@@ -18,3 +18,11 @@ Festive color theme (saffron, cream, maroon, green)
 HTML5
 
 CSS3 (Flexbox/Grid for layout, media queries for responsiveness)
+
+
+## 🛠️ Reflections
+
+This project helped me:
+-This project helped me to understand page layout.
+-This helped me understand fontstyles,font size.
+-This helped me to learn transition.
